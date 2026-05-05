@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Sujal Salekar</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=IBM+Plex+Mono:wght@300;400;500&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">SS<span class="dot">.</span></a>
+    <button class="nav-toggle" aria-label="Toggle menu">&#9776;</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header class="page-header">
+    <span class="mono-tag">// About Me</span>
+    <h1 class="page-title">Hi, I'm <em>Sujal</em></h1>
+    <p class="page-subtitle">A Computer Science student from Pune who loves coding and cracking tough logical problems.</p>
+  </header>
+
+  <!-- BIO SECTION -->
+  <section class="about-bio">
+    <div class="bio-portrait">
+      <div class="portrait-frame">
+        <svg viewBox="0 0 300 360" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+          <defs>
+            <linearGradient id="portraitGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" style="stop-color:#0a1628"/>
+              <stop offset="100%" style="stop-color:#0a2e4a"/>
+            </linearGradient>
+          </defs>
+          <rect width="300" height="360" fill="url(#portraitGrad)"/>
+          <!-- Abstract figure -->
+          <ellipse cx="150" cy="125" rx="52" ry="56" fill="#38bdf8" opacity="0.12"/>
+          <ellipse cx="150" cy="122" rx="36" ry="40" fill="#38bdf8" opacity="0.18"/>
+          <ellipse cx="150" cy="119" rx="20" ry="23" fill="#38bdf8" opacity="0.25"/>
+          <path d="M55 360 Q55 255 100 238 Q128 228 150 233 Q172 228 200 238 Q245 255 245 360 Z" fill="#38bdf8" opacity="0.1"/>
+          <!-- Grid lines -->
+          <line x1="0" y1="120" x2="300" y2="120" stroke="#38bdf8" stroke-width="0.5" opacity="0.15"/>
+          <line x1="0" y1="240" x2="300" y2="240" stroke="#38bdf8" stroke-width="0.5" opacity="0.1"/>
+          <line x1="150" y1="0" x2="150" y2="360" stroke="#38bdf8" stroke-width="0.5" opacity="0.1"/>
+          <!-- Corner decorations -->
+          <rect x="15" y="15" width="30" height="2" fill="#38bdf8" opacity="0.4"/>
+          <rect x="15" y="15" width="2" height="30" fill="#38bdf8" opacity="0.4"/>
+          <rect x="255" y="15" width="30" height="2" fill="#38bdf8" opacity="0.4"/>
+          <rect x="283" y="15" width="2" height="30" fill="#38bdf8" opacity="0.4"/>
+          <rect x="15" y="343" width="30" height="2" fill="#38bdf8" opacity="0.4"/>
+          <rect x="15" y="313" width="2" height="30" fill="#38bdf8" opacity="0.4"/>
+          <!-- Name text -->
+          <text x="150" y="310" font-family="monospace" font-size="11" fill="#38bdf8" opacity="0.5" text-anchor="middle" letter-spacing="4">SUJAL SALEKAR</text>
+          <text x="150" y="328" font-family="monospace" font-size="8" fill="#38bdf8" opacity="0.35" text-anchor="middle" letter-spacing="3">CS STUDENT</text>
+        </svg>
+        <div class="portrait-tag mono-tag">Sujal Salekar</div>
+      </div>
+      <div class="portrait-badges">
+        <div class="badge">📍 Pune, Maharashtra</div>
+        <div class="badge">🎓 B.Tech CS — MIT Alandi</div>
+        <div class="badge">💡 Open to Internships</div>
+        <div class="badge">✉️ sujalsalekar68574@gmail.com</div>
+      </div>
+    </div>
+
+    <div class="bio-content">
+      <p class="bio-lead">
+        I'm a <em>Computer Science student</em> at MIT Alandi, Pune, with a deep interest in coding and logical problem solving.
+      </p>
+      <p class="bio-body">
+        Ever since I wrote my first program, I've been hooked on the process of breaking down complex problems and turning them into clean, working solutions. I enjoy the challenge that comes with thinking through algorithms, debugging tricky logic, and learning how things work under the hood.
+      </p>
+      <p class="bio-body">
+        My core languages are <strong>Python, C, and C++</strong>. I'm currently building my foundations in Data Structures and Algorithms, Object-Oriented Programming, and web technologies. I believe that strong fundamentals are the key to becoming a versatile developer.
+      </p>
+      <p class="bio-body">
+        I'm eager to apply my skills in real-world projects, contribute to teams, and keep growing as a developer. If you have an opportunity, a project idea, or just want to connect — I'd love to hear from you.
+      </p>
+      <div class="bio-actions">
+        <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+        <a href="#" class="btn btn-ghost">Download CV →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS SECTION -->
+  <section class="skills-section">
+    <div class="section-header">
+      <span class="mono-tag">// Skills & Technologies</span>
+    </div>
+    <div class="skills-grid">
+
+      <div class="skill-category">
+        <h3 class="skill-cat-title">Programming Languages</h3>
+        <ul class="skill-list">
+          <li class="skill-item">
+            <span class="skill-name">Python</span>
+            <div class="skill-bar"><div class="skill-fill" style="--fill: 80%"></div></div>
+          </li>
+          <li class="skill-item">
+            <span class="skill-name">C</span>
+            <div class="skill-bar"><div class="skill-fill" style="--fill: 75%"></div></div>
+          </li>
+          <li class="skill-item">
+            <span class="skill-name">C++</span>
+            <div class="skill-bar"><div class="skill-fill" style="--fill: 70%"></div></div>
+          </li>
+          <li class="skill-item">
+            <span class="skill-name">JavaScript (learning)</span>
+            <div class="skill-bar"><div class="skill-fill" style="--fill: 40%"></div></div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="skill-category">
+        <h3 class="skill-cat-title">CS Fundamentals</h3>
+        <ul class="skill-list">
+          <li class="skill-item">
+            <span class="skill-name">Data Structures</span>
+            <div class="skill-bar"><div class="skill-fill" style="--fill: 72%"></div></div>
+          </li>
+          <li class="skill-item">
+            <span class="skill-name">Algorithms</span>
+            <div class="skill-bar"><div class="skill-fill" style="--fill: 68%"></div></div>
+          </li>
+          <li class="skill-item">
+            <span class="skill-name">OOP Concepts</span>
+            <div class="skill-bar"><div class="skill-fill" style="--fill: 78%"></div></div>
+          </li>
+          <li class="skill-item">
+            <span class="skill-name">Problem Solving</span>
+            <div class="skill-bar"><div class="skill-fill" style="--fill: 82%"></div></div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="skill-category">
+        <h3 class="skill-cat-title">Web & Tools</h3>
+        <ul class="skill-list">
+          <li class="skill-item">
+            <span class="skill-name">HTML & CSS</span>
+            <div class="skill-bar"><div class="skill-fill" style="--fill: 65%"></div></div>
+          </li>
+          <li class="skill-item">
+            <span class="skill-name">Git & GitHub</span>
+            <div class="skill-bar"><div class="skill-fill" style="--fill: 60%"></div></div>
+          </li>
+          <li class="skill-item">
+            <span class="skill-name">Linux / Terminal</span>
+            <div class="skill-bar"><div class="skill-fill" style="--fill: 55%"></div></div>
+          </li>
+          <li class="skill-item">
+            <span class="skill-name">VS Code</span>
+            <div class="skill-bar"><div class="skill-fill" style="--fill: 85%"></div></div>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- EDUCATION TIMELINE -->
+  <section class="experience-section">
+    <div class="section-header">
+      <span class="mono-tag">// Education</span>
+    </div>
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <div class="timeline-date mono-tag">2023 – Present</div>
+        <div class="timeline-content">
+          <h3 class="timeline-role">B.Tech — Computer Science Engineering</h3>
+          <span class="timeline-company">MIT Alandi, Pune, Maharashtra</span>
+          <p>Currently pursuing my Bachelor's in Computer Science. Studying subjects including Data Structures, Algorithms, OOP, Database Management Systems, Computer Networks, and Operating Systems.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-date mono-tag">2021 – 2023</div>
+        <div class="timeline-content">
+          <h3 class="timeline-role">Higher Secondary Certificate (HSC)</h3>
+          <span class="timeline-company">Science Stream — Maharashtra Board</span>
+          <p>Completed HSC with Physics, Chemistry, and Mathematics. Developed strong logical and analytical thinking that continues to support my coding journey.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- INTERESTS -->
+  <section class="interests-section">
+    <div class="section-header">
+      <span class="mono-tag">// What I Enjoy</span>
+    </div>
+    <div class="interests-grid">
+      <div class="interest-item"><span class="interest-icon">🧩</span><span class="interest-label">Problem Solving</span></div>
+      <div class="interest-item"><span class="interest-icon">💻</span><span class="interest-label">Coding</span></div>
+      <div class="interest-item"><span class="interest-icon">📐</span><span class="interest-label">Logic & Math</span></div>
+      <div class="interest-item"><span class="interest-icon">🔧</span><span class="interest-label">Hardware Projects</span></div>
+      <div class="interest-item"><span class="interest-icon">📖</span><span class="interest-label">Learning New Tech</span></div>
+      <div class="interest-item"><span class="interest-icon">🌐</span><span class="interest-label">Web Development</span></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-top">
+      <p class="footer-tagline">Let's <em>connect</em> and build something great.</p>
+      <a href="contact.html" class="btn btn-primary">Say Hello</a>
+    </div>
+    <div class="footer-bottom">
+      <span class="mono-tag">© 2024 Sujal Salekar</span>
+      <nav class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

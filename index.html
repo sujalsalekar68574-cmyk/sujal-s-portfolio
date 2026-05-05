@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sujal Salekar — Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=IBM+Plex+Mono:wght@300;400;500&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">SS<span class="dot">.</span></a>
+    <button class="nav-toggle" aria-label="Toggle menu">&#9776;</button>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-eyebrow">
+      <span class="mono-tag">👋 Welcome to my portfolio</span>
+      <span class="mono-tag available">● Open to Opportunities</span>
+    </div>
+    <h1 class="hero-title">
+      <span class="line">Sujal</span>
+      <span class="line accent">Salekar</span>
+    </h1>
+    <div class="hero-role">
+      <span class="role-badge mono-tag">Computer Science Student</span>
+      <span class="role-divider">at</span>
+      <span class="role-college">MIT Alandi, Pune</span>
+    </div>
+    <p class="hero-desc">
+      Passionate about <em>coding</em> and <em>logical problem solving</em>. 
+      Building skills in Python, C, and C++ — one project at a time.
+    </p>
+    <div class="hero-cta">
+      <a href="projects.html" class="btn btn-primary">View My Projects</a>
+      <a href="contact.html" class="btn btn-ghost">Get in Touch</a>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span class="mono-tag">Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </header>
+
+  <!-- MARQUEE -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>Python</span><span class="sep">◆</span>
+      <span>C</span><span class="sep">◆</span>
+      <span>C++</span><span class="sep">◆</span>
+      <span>HTML</span><span class="sep">◆</span>
+      <span>CSS</span><span class="sep">◆</span>
+      <span>JavaScript</span><span class="sep">◆</span>
+      <span>Problem Solving</span><span class="sep">◆</span>
+      <span>Data Structures</span><span class="sep">◆</span>
+      <span>Algorithms</span><span class="sep">◆</span>
+      <span>Python</span><span class="sep">◆</span>
+      <span>C</span><span class="sep">◆</span>
+      <span>C++</span><span class="sep">◆</span>
+      <span>HTML</span><span class="sep">◆</span>
+      <span>CSS</span><span class="sep">◆</span>
+      <span>JavaScript</span><span class="sep">◆</span>
+      <span>Problem Solving</span><span class="sep">◆</span>
+      <span>Data Structures</span><span class="sep">◆</span>
+      <span>Algorithms</span><span class="sep">◆</span>
+    </div>
+  </div>
+
+  <!-- FEATURED PROJECTS PREVIEW -->
+  <section class="featured-section">
+    <div class="section-header">
+      <span class="mono-tag">// Selected Projects</span>
+      <a href="projects.html" class="view-all-link">View all →</a>
+    </div>
+    <div class="featured-grid">
+
+      <article class="featured-card card-large">
+        <div class="card-image" style="background: linear-gradient(135deg, #0a1628 0%, #0d2137 50%, #0a2e4a 100%);">
+          <div class="card-image-overlay"><span class="project-year mono-tag">Real Project</span></div>
+          <div class="placeholder-graphic">
+            <svg viewBox="0 0 200 130" xmlns="http://www.w3.org/2000/svg">
+              <!-- Water tank -->
+              <rect x="60" y="20" width="80" height="90" rx="4" fill="none" stroke="#38bdf8" stroke-width="1.5" opacity="0.7"/>
+              <!-- Water fill -->
+              <rect x="61" y="65" width="78" height="44" rx="2" fill="#38bdf8" opacity="0.2"/>
+              <!-- Water level line -->
+              <line x1="60" y1="65" x2="140" y2="65" stroke="#38bdf8" stroke-width="1.5" opacity="0.8" stroke-dasharray="4,2"/>
+              <!-- Sensor lines -->
+              <line x1="75" y1="30" x2="75" y2="100" stroke="#38bdf8" stroke-width="1" opacity="0.4"/>
+              <line x1="100" y1="30" x2="100" y2="100" stroke="#38bdf8" stroke-width="1" opacity="0.4"/>
+              <line x1="125" y1="30" x2="125" y2="100" stroke="#38bdf8" stroke-width="1" opacity="0.4"/>
+              <!-- Level indicators -->
+              <circle cx="75" cy="65" r="4" fill="#38bdf8" opacity="0.9"/>
+              <circle cx="100" cy="65" r="4" fill="#38bdf8" opacity="0.9"/>
+              <!-- LED indicator -->
+              <circle cx="165" cy="40" r="7" fill="#22c55e" opacity="0.8"/>
+              <circle cx="165" cy="65" r="7" fill="#facc15" opacity="0.8"/>
+              <circle cx="165" cy="90" r="7" fill="#ef4444" opacity="0.8"/>
+            </svg>
+          </div>
+        </div>
+        <div class="card-content">
+          <div class="card-tags">
+            <span class="tag">Embedded C</span>
+            <span class="tag">Electronics</span>
+            <span class="tag">IoT</span>
+          </div>
+          <h2 class="card-title">Water Level Indicator</h2>
+          <p class="card-desc">A hardware project using sensors to monitor and display water levels in real time with LED indicators.</p>
+          <a href="projects.html" class="card-link">See details →</a>
+        </div>
+      </article>
+
+      <article class="featured-card card-small">
+        <div class="card-image" style="background: linear-gradient(135deg, #0f1a0f 0%, #1a3320 50%, #0f2a18 100%);">
+          <div class="placeholder-graphic">
+            <svg viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg">
+              <text x="20" y="35" font-family="monospace" font-size="10" fill="#4ade80" opacity="0.9">def solve(n):</text>
+              <text x="30" y="52" font-family="monospace" font-size="10" fill="#4ade80" opacity="0.7">  if n == 0:</text>
+              <text x="40" y="69" font-family="monospace" font-size="10" fill="#4ade80" opacity="0.7">    return 1</text>
+              <text x="30" y="86" font-family="monospace" font-size="10" fill="#4ade80" opacity="0.7">  return n * solve</text>
+              <text x="20" y="103" font-family="monospace" font-size="10" fill="#86efac" opacity="0.5">▊</text>
+            </svg>
+          </div>
+        </div>
+        <div class="card-content">
+          <div class="card-tags">
+            <span class="tag">Python</span>
+            <span class="tag">DSA</span>
+          </div>
+          <h2 class="card-title">Algorithm Visualizer</h2>
+          <p class="card-desc">Visual tool for sorting & searching algorithms built in Python.</p>
+          <a href="projects.html" class="card-link">See details →</a>
+        </div>
+      </article>
+
+      <article class="featured-card card-small">
+        <div class="card-image" style="background: linear-gradient(135deg, #1a0f1f 0%, #2d1b3d 50%, #1a0d2e 100%);">
+          <div class="placeholder-graphic">
+            <svg viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg">
+              <rect x="30" y="25" width="140" height="70" rx="6" fill="none" stroke="#c084fc" stroke-width="1.5" opacity="0.6"/>
+              <rect x="45" y="40" width="50" height="8" rx="4" fill="#c084fc" opacity="0.5"/>
+              <rect x="45" y="56" width="110" height="5" rx="2.5" fill="#c084fc" opacity="0.3"/>
+              <rect x="45" y="68" width="85" height="5" rx="2.5" fill="#c084fc" opacity="0.3"/>
+              <rect x="45" y="80" width="60" height="8" rx="4" fill="#c084fc" opacity="0.4"/>
+            </svg>
+          </div>
+        </div>
+        <div class="card-content">
+          <div class="card-tags">
+            <span class="tag">C++</span>
+            <span class="tag">OOP</span>
+          </div>
+          <h2 class="card-title">Student Record System</h2>
+          <p class="card-desc">C++ console app to manage student data using file handling and OOP.</p>
+          <a href="projects.html" class="card-link">See details →</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- QUICK STATS -->
+  <section class="stats-section">
+    <div class="stat-item">
+      <span class="stat-number">B.Tech</span>
+      <span class="stat-label">CS — MIT Alandi</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <span class="stat-number">3+</span>
+      <span class="stat-label">Projects Built</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <span class="stat-number">3</span>
+      <span class="stat-label">Core Languages</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <span class="stat-number">∞</span>
+      <span class="stat-label">Problems to Solve</span>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <p class="footer-tagline">Let's <em>connect</em> and build something great.</p>
+      <a href="contact.html" class="btn btn-primary">Say Hello</a>
+    </div>
+    <div class="footer-bottom">
+      <span class="mono-tag">© 2024 Sujal Salekar</span>
+      <nav class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
